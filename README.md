@@ -4,7 +4,7 @@
 
 <h1 align="center">Squok</h1>
 
-<p align="center"><b>Square dock — it is Squok.</b></p>
+<p align="center"><b>Square dock is Squok.</b></p>
 
 ---
 
