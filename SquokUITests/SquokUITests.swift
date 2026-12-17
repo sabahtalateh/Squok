@@ -1,6 +1,6 @@
 //
-//  AppsWidgetUITests.swift
-//  AppsWidgetUITests
+//  SquokUITests.swift
+//  SquokUITests
 //
 //  Created by Aleksandr Kravtsov on 17.12.2026.
 //
@@ -9,7 +9,7 @@ import Testing
 import XCUIAutomation
 
 @MainActor
-struct AppsWidgetUITests {
+struct SquokUITests {
     let app = XCUIApplication()
 
     init() {

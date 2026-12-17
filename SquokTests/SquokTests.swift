@@ -1,14 +1,14 @@
 //
-//  AppsWidgetTests.swift
-//  AppsWidgetTests
+//  SquokTests.swift
+//  SquokTests
 //
 //  Created by Aleksandr Kravtsov on 17.12.2026.
 //
 
 import Testing
-@testable import AppsWidget
+@testable import Squok
 
-struct AppsWidgetTests {
+struct SquokTests {
 
     @Test func example() async throws {
         // Write your test here and use APIs like `#expect(...)` to check expected conditions.
