@@ -32,11 +32,3 @@ Open `Squok.xcodeproj` in Xcode and run the **Squok** scheme. Runs on macOS 14 o
 
 The app has no real window of its own: it hosts the widget and launches apps for it
 through `squok://open?bundle=<bundle id>` links.
-
-## The icon
-
-The icon is drawn in code, no design tools involved:
-
-```bash
-swiftc -O Design/make_icon.swift -o /tmp/make_icon && /tmp/make_icon icon_1024.png
-```
