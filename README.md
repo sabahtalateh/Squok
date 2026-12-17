@@ -17,13 +17,6 @@ put the widget on the desktop, and click an icon to launch the app.
 - **Medium** widget: 4 × 2 apps
 - **Large** widget: 4 × 4 apps, with names
 
-## Adding the widget
-
-1. Open **Squok** once. It shows a short how-to.
-2. Right-click the desktop and choose **Edit Widgets…**
-3. Find **Squok** and drag the **Apps** widget onto the desktop.
-4. Right-click the widget, choose **Edit "Apps"** and pick your apps.
-
 ## Building
 
 Open `Squok.xcodeproj` in Xcode and run the **Squok** scheme. Runs on macOS 14 or later.
