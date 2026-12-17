@@ -11,6 +11,12 @@
 Squok is a macOS desktop widget that works like a small square Dock: pick your apps,
 put the widget on the desktop, and click an icon to launch the app.
 
+<p align="center">
+  <img src="docs/widget.png" width="180" alt="Squok widget on the desktop">
+  &nbsp;&nbsp;&nbsp;
+  <img src="docs/edit-apps.png" width="390" alt="Choosing apps in Edit Apps">
+</p>
+
 ## Features
 
 - **Small** widget: 2 × 2 apps
