@@ -14,7 +14,7 @@ put the widget on the desktop, and click an icon to launch the app.
 ## Why
 
 Don't want to open Launchpad and search for an app every time, but don't want to clutter
-the Dock either? Use **Squok** as an extra dock right on the desktop.
+the Dock either? Just **Squok** extra icons right into the desktop.
 
 ## How to use
 
