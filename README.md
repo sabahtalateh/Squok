@@ -16,8 +16,6 @@ put the widget on the desktop, and click an icon to launch the app.
 - **Small** widget: 2 × 2 apps
 - **Medium** widget: 4 × 2 apps
 - **Large** widget: 4 × 4 apps, with names
-- Apps are chosen in Edit Widget from the apps installed on the Mac.
-- Apps that are deleted disappear from the widget.
 
 ## Adding the widget
 
@@ -29,6 +27,3 @@ put the widget on the desktop, and click an icon to launch the app.
 ## Building
 
 Open `Squok.xcodeproj` in Xcode and run the **Squok** scheme. Runs on macOS 14 or later.
-
-The app has no real window of its own: it hosts the widget and launches apps for it
-through `squok://open?bundle=<bundle id>` links.
