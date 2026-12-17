@@ -4,24 +4,24 @@
 
 <h1 align="center">Squok</h1>
 
-<p align="center"><b>Square dock — it is Squok.</b> Quack.</p>
+<p align="center"><b>Square dock — it is Squok.</b></p>
 
 ---
 
-Squok is a tiny macOS desktop widget that works like a little square Dock: pick your
-favorite apps, put them on the desktop, click an icon to launch it. That's it. The duck
-insisted on being in the icon, and nobody had the heart to say no.
+Squok is a macOS desktop widget that works like a small square Dock: pick your apps,
+put the widget on the desktop, and click an icon to launch the app.
 
-## What it does
+## Features
 
-- 🟥 **Small** widget: 2 × 2 apps
-- 🟦 **Medium** widget: 4 × 2 apps
-- 🟩 **Large** widget: 4 × 4 apps, with names
-- 🦆 Click an icon and the app opens. Deleted an app? It quietly waddles out of the widget.
+- **Small** widget: 2 × 2 apps
+- **Medium** widget: 4 × 2 apps
+- **Large** widget: 4 × 4 apps, with names
+- Apps are chosen in Edit Widget from the apps installed on the Mac.
+- Apps that are deleted disappear from the widget.
 
-## Getting your duck in a row
+## Adding the widget
 
-1. Open **Squok** once. It shows a short how-to and leaves.
+1. Open **Squok** once. It shows a short how-to.
 2. Right-click the desktop and choose **Edit Widgets…**
 3. Find **Squok** and drag the **Apps** widget onto the desktop.
 4. Right-click the widget, choose **Edit "Apps"** and pick your apps.
